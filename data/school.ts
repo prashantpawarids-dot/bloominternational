@@ -155,7 +155,7 @@ export const staff = [
     id: 3,
     name: 'Mrs. Sangita Suryakant Bodke',
     role: 'Director',
-    image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=400&fit=crop',
+    image: 'https://imgs.search.brave.com/boTqiQ-EbZsBWYB0EIraZMoviKffLxla60R55TeZGh8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wbHVz/LnVuc3BsYXNoLmNv/bS9wcmVtaXVtX3Bo/b3RvLTE2ODIwODk3/ODk4NTItZTMwMjNm/ZjZkZjI0P2ZtPWpw/ZyZxPTYwJnc9MzAw/MCZpeGxpYj1yYi00/LjEuMCZpeGlkPU0z/d3hNakEzZkRCOE1I/eHpaV0Z5WTJoOE5Y/eDhhVzVrYVdGdUpU/SXdkR1ZoWTJobGNu/eGxibnd3Zkh3d2ZI/eDhNQT09',
     bio: 'Focused on nurturing every child’s potential through personal attention and care.',
   },
   {
